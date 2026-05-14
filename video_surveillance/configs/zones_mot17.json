@@ -1,0 +1,34 @@
+{
+  "zones": [
+    {
+      "id": "zone_road",
+      "name": "Road / Crossing",
+      "polygon": [
+        [0, 350],
+        [1920, 350],
+        [1920, 600],
+        [0, 600]
+      ],
+      "color": [0, 0, 255],
+      "restricted": true
+    },
+    {
+      "id": "zone_platform",
+      "name": "Platform / Waiting Area",
+      "polygon": [
+        [200, 100],
+        [900, 100],
+        [900, 340],
+        [200, 340]
+      ],
+      "color": [0, 165, 255],
+      "restricted": false
+    }
+  ],
+  "settings": {
+    "loitering_threshold_seconds": 8.0,
+    "loitering_motion_threshold_px": 25.0,
+    "confidence_threshold": 0.35,
+    "dedup_cooldown_seconds": 5.0
+  }
+}

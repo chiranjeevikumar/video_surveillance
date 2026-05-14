@@ -1,0 +1,46 @@
+{
+  "zones": [
+    {
+      "id": "zone_entrance",
+      "name": "Restricted Entrance",
+      "polygon": [
+        [50, 300],
+        [250, 300],
+        [250, 480],
+        [50, 480]
+      ],
+      "color": [0, 0, 255],
+      "restricted": true
+    },
+    {
+      "id": "zone_lobby",
+      "name": "Lobby Area",
+      "polygon": [
+        [300, 150],
+        [600, 150],
+        [600, 400],
+        [300, 400]
+      ],
+      "color": [0, 165, 255],
+      "restricted": false
+    },
+    {
+      "id": "zone_exit",
+      "name": "Emergency Exit",
+      "polygon": [
+        [550, 350],
+        [720, 350],
+        [720, 480],
+        [550, 480]
+      ],
+      "color": [0, 0, 200],
+      "restricted": true
+    }
+  ],
+  "settings": {
+    "loitering_threshold_seconds": 5.0,
+    "loitering_motion_threshold_px": 20.0,
+    "confidence_threshold": 0.4,
+    "dedup_cooldown_seconds": 3.0
+  }
+}
